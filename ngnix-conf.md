@@ -4,7 +4,7 @@ nginx优雅重启
 
 
 #/usr/local/nginx/conf/nginx.conf
-
+```c
 user root;
 worker_processes auto;
 pid /run/nginx.pid;
@@ -69,3 +69,4 @@ server {
         }
 }
 }
+```
