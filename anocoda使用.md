@@ -1,5 +1,5 @@
 jupyter环境安装：
-
+```
 1. anocoda  下载，安装，
 
 Python 2.7 version
@@ -73,3 +73,4 @@ https://github.com/jupyter/jupyter/wiki/Jupyter-kernels
 export http_proxy=http://<proxy>:<port>
 export https_proxy=http://<proxy>:<port>
 sudo -E add-apt-repository ppa:linaro-maintainers/toolchain     ---sudo环境变量引入
+```
