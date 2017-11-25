@@ -52,4 +52,5 @@ http://markdown-docs-zh.readthedocs.io/zh_CN/latest/user-guide/configuration/
 
 markdown使用方法：
 https://www.zhihu.com/question/20409634
-
+nbviewer：
+http://nbviewer.jupyter.org/
